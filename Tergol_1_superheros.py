@@ -48,8 +48,8 @@ print("\n🦸 Actors in Marvel Cinematic Universe:", actors_mcu)
 print("\n🦇 Actors in DC Extended Universe:", actors_dceu)
 
 
-print("\n🎭 Actors in superhero movies (any franchise):", actors_superhero)
-print ('all: ' ,actors_superhero & actors_dceu & actors_mcu)
+print("\n🎭 Actors in superhero movies (any franchise): ")
+print (actors_superhero | actors_dceu | actors_mcu)
 
 print("\n❓ Actors in superhero movies but NOT in MCU?")
 print (actors_superhero - actors_mcu)
@@ -62,4 +62,4 @@ print("\n❓ Actors ONLY in MCU (not in other franchises)?")
 print (actors_superhero - actors_dceu)
 
 print("\n❓ Is all_superhero_actors a superset of DCEU?")
-print (actors_dceu >= actors_superhero)
+print (actors_dceu <= actors_superhero)
